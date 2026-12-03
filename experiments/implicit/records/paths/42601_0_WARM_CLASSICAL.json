@@ -1,0 +1,25 @@
+{
+  "base_id": "pathlarge_42601_m100",
+  "method": "WARM_CLASSICAL",
+  "seed": 42601,
+  "property_id": "include_north_entrance",
+  "m": 100,
+  "layers": 16,
+  "status": "OPTIMAL",
+  "lb": 1,
+  "ub": 1,
+  "C": [
+    21
+  ],
+  "first_certificate_s": 0.1296178000047803,
+  "first_compact_s": 0.13448520004749298,
+  "note": null,
+  "vplus": 2362,
+  "vminus": 2431,
+  "warm_size": 2,
+  "wall_s": 30.07322220003698,
+  "outer_candidates": 11,
+  "bad_cuts": 10,
+  "inner_disjunctive_solves": 66,
+  "gap": 0.0
+}

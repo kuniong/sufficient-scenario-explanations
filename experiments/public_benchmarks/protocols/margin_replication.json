@@ -1,0 +1,10 @@
+{
+  "purpose": "Exploratory analysis of margin endpoints on public-derived models. Specified after seeing aggregate public explanation outcomes and before drawing triples.",
+  "m": 100,
+  "seed": 731937,
+  "set_size": 3,
+  "draws": 256,
+  "sampling": "Uniform triples with replacement across trials, without replacement within a trial. Share trials across properties on the same input. Include every prespecified positive direction and retain all signed eligibility counts separately.",
+  "endpoints": ["minimum SSE cardinality", "minimum separated cardinality / minimum SSE cardinality", "P(initial reproduction fails)", "P(some completion defeats the property | initial reproduction succeeds)"],
+  "analysis": "Within each application, report pooled descriptive Spearman correlations at m=100 and the range under deletion of each source family. Suppress undefined correlations or conditional rates. These ranges are sensitivity diagnostics, not confidence intervals."
+}

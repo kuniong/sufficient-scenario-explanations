@@ -1,0 +1,4 @@
+model,queries,cardinality_SSE,cardinality_separated,effort_SSE,effort_separated,strict_effort_savings
+Facility,47,65,74,323,513,22
+Network,51,69,72,458,607,23
+Total,98,134,146,781,1120,45

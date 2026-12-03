@@ -1,0 +1,9 @@
+base_id,property_id,status,separated_rows
+pathlarge_42601_m100,include_north_entrance,PASS,7
+pathlarge_42601_m100,exclude_south_central_bridge,PASS,4
+pathlarge_42602_m500,include_north_entrance,PASS,3
+pathlarge_42602_m500,exclude_south_central_bridge,PASS,4
+pathlarge_42603_m100,include_north_entrance,PASS,3
+pathlarge_42603_m100,exclude_south_central_bridge,PASS,0
+pathlarge_42604_m500,include_north_entrance,PASS,2
+pathlarge_42604_m500,exclude_south_central_bridge,PASS,5

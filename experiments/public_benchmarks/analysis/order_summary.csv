@@ -1,0 +1,17 @@
+model,objective,order,mode,session_median_time_sum_s,streams,queries,calls,new_cuts
+facility,effort,forward,hybrid,0.09792849980294704,12,34,61,173
+facility,effort,forward,hybrid_reuse,0.08956140012014657,12,34,44,103
+facility,effort,reverse,hybrid,0.0964650004170835,12,34,61,173
+facility,effort,reverse,hybrid_reuse,0.08053410006687045,12,34,36,80
+facility,unit,forward,hybrid,0.05090720031876117,12,34,29,86
+facility,unit,forward,hybrid_reuse,0.05657359957695007,12,34,25,68
+facility,unit,reverse,hybrid,0.057002499932423234,12,34,29,86
+facility,unit,reverse,hybrid_reuse,0.044627000228501856,12,34,19,49
+network,effort,forward,hybrid,0.057538599940016866,12,30,44,91
+network,effort,forward,hybrid_reuse,0.05306830001063645,12,30,32,48
+network,effort,reverse,hybrid,0.06495379959233105,12,30,44,91
+network,effort,reverse,hybrid_reuse,0.05888830020558089,12,30,33,49
+network,unit,forward,hybrid,0.029412099858745933,12,30,15,40
+network,unit,forward,hybrid_reuse,0.02702030004002154,12,30,9,20
+network,unit,reverse,hybrid,0.025314100086688995,12,30,15,40
+network,unit,reverse,hybrid_reuse,0.023253499763086438,12,30,9,21

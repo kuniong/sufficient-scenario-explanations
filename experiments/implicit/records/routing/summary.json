@@ -1,0 +1,70 @@
+{
+  "reference_status": "FINISHED",
+  "unique_geometries": 5,
+  "reference_paired_models": 10,
+  "reference_complete_directed_queries": 20,
+  "reference_eligible": 15,
+  "reference_separated_more": 3,
+  "reference_actual_calls": {
+    "ADAPTIVE": 79,
+    "EAGER": 1800,
+    "FIXED": 1290
+  },
+  "reference_actual_seconds": {
+    "ADAPTIVE": 0.2887569997692475,
+    "EAGER": 9.562204500194639,
+    "FIXED": 6.786038900143467
+  },
+  "reference_paired_median_speedups": {
+    "EAGER": 32.92775288967764,
+    "FIXED": 14.72764066321773
+  },
+  "adaptive_first_proof_layers": {
+    "SEPARATED_SINGLETON": 9,
+    "FULL_SIGN": 5,
+    "CANONICAL_SINGLETON": 4,
+    "SEPARATED_UPPER_CANONICAL_LOWER": 2
+  },
+  "q80_initial_stage_calls": {
+    "ADAPTIVE": 109,
+    "FIXED": 120
+  },
+  "q80_initial_stage_s": {
+    "ADAPTIVE": 32.32031870004721,
+    "FIXED": 32.53728899999987
+  },
+  "q80_initial_stage_statuses": {
+    "ADAPTIVE": {
+      "UNKNOWN_SIGN": 18,
+      "INELIGIBLE": 2
+    },
+    "FIXED": {
+      "UNKNOWN_SIGN": 19,
+      "INELIGIBLE": 1
+    }
+  },
+  "q80_escalation_directed_queries": 10,
+  "q80_escalation_statuses": {
+    "ADAPTIVE": {
+      "UNKNOWN_SIGN": 4,
+      "OPTIMAL": 4,
+      "INELIGIBLE": 2
+    },
+    "FIXED": {
+      "UNKNOWN_SIGN": 9,
+      "INELIGIBLE": 1
+    }
+  },
+  "q80_escalation_exact_attempts": {
+    "ADAPTIVE": 54,
+    "FIXED": 100
+  },
+  "q80_escalation_exactly_closed": {
+    "ADAPTIVE": 21,
+    "FIXED": 41
+  },
+  "q80_escalation_combined_seconds": {
+    "ADAPTIVE": 61.387668399838724,
+    "FIXED": 110.36548310017679
+  }
+}

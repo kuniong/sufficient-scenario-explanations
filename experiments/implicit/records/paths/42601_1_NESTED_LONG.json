@@ -1,0 +1,25 @@
+{
+  "base_id": "pathlarge_42601_m100",
+  "seed": 42601,
+  "property_id": "exclude_south_central_bridge",
+  "m": 100,
+  "layers": 16,
+  "method": "NESTED_LONG",
+  "status": "OPTIMAL",
+  "lb": 2,
+  "ub": 2,
+  "C": [
+    26,
+    57
+  ],
+  "first_certificate_s": 0.11135659995488822,
+  "first_compact_s": 9.77484089997597,
+  "note": null,
+  "vplus": 2362,
+  "vminus": 2415,
+  "wall_s": 9.774849000037648,
+  "outer_candidates": 19,
+  "bad_cuts": 18,
+  "inner_disjunctive_solves": 51,
+  "gap": 0.0
+}

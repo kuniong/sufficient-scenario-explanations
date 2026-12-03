@@ -1,0 +1,5 @@
+method,objective_queries,exact_calls,new_cuts,reused_cuts,rows_priced
+Cold exact separation,196,420,740,0,2062
+Add greedy incumbent and bound stop,196,224,561,0,1215
+Add separated candidate screen,196,223,561,0,1215
+Add cross-property reuse,196,166,337,218,981

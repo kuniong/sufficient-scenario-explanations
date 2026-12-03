@@ -1,0 +1,4 @@
+method,attempts,optimal,unresolved,actual_wall_sum_s,observed_wall_median_including_time_limits_s,solved_only_median_proof_s,first_compact_incumbents,median_time_first_compact_s,screen_checks,screens_certified,initial_ub_closes,inner_infeasible_closes,prefix_tree_closes
+HYBRID,6,6,0,105.95420779997949,15.292364599998109,15.292364599998109,6,0.7253925999975763,43,1,1,0,4
+NESTED_LONG,6,4,2,480.734286999912,92.10714415000984,59.62917314999504,4,59.62916180002503,0,0,0,4,0
+WARM_CLASSICAL,6,4,2,525.2308254999807,108.36355559999356,72.74734604998957,6,0.7345777999726124,106,0,1,3,0

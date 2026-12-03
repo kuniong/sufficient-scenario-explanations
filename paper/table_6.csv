@@ -1,0 +1,5 @@
+panel,scenario,service_region,affected_local_sites,available_capacities,rival_open_sites,tau_zero,scenario_cost
+evidence,18,2,"[1,7]","[367,367]",,,
+evidence,46,1,"[3,4,5]","[345,315,285]",,,
+rival,18,,,,"[1,3,6,7]",2564958491,3018383641
+rival,46,,,,"[1,3,4,6]",3759390287,3932035004

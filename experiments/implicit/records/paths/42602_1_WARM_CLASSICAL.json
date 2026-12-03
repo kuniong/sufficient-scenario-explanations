@@ -1,0 +1,27 @@
+{
+  "base_id": "pathlarge_42602_m500",
+  "method": "WARM_CLASSICAL",
+  "seed": 42602,
+  "property_id": "exclude_south_central_bridge",
+  "m": 500,
+  "layers": 16,
+  "status": "OPTIMAL",
+  "lb": 3,
+  "ub": 3,
+  "C": [
+    65,
+    293,
+    497
+  ],
+  "first_certificate_s": 0.6373545000096783,
+  "first_compact_s": 0.7987795999506488,
+  "note": null,
+  "vplus": 2667,
+  "vminus": 2671,
+  "warm_size": 5,
+  "wall_s": 38.14051559998188,
+  "outer_candidates": 33,
+  "bad_cuts": 32,
+  "inner_disjunctive_solves": 46,
+  "gap": 0.0
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "complete_catalog_call_records": 154,
+  "independent_customer_subset_inequalities": 987222,
+  "distinct_complete_catalogs": 149,
+  "terminal_query_records": 20,
+  "final_resolved_across_arms": 7,
+  "resolved_also_proved_with_rational_lower_bounds": 4,
+  "additional_integer_lower_bounds_exhaustively_verified": 148,
+  "resolved_verified_independently_with_integer_bounds": 7,
+  "alternate_cp_sat_sample": 4,
+  "alternate_cp_sat_proved": 1,
+  "wall_s": 22.7236147999065
+}

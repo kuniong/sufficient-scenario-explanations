@@ -1,0 +1,8 @@
+include CITATION.cff requirements.txt
+recursive-include docs *.md
+recursive-include paper *.csv *.pdf *.png
+recursive-include tests *.py
+recursive-include experiments *.md *.csv *.npz *.json *.gz *.txt *.jsonl
+prune build
+prune dist
+global-exclude *.pyc *.pyo *.nbi *.nbc

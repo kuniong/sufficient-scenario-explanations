@@ -1,0 +1,99 @@
+base_id,model,source_id,cluster_id,seed,m,family_id,property_id,min_k,min_sep_k,cheapest_min_k_effort,cheapest_min_sep_k_effort,lex_exact,lex_separated,effort_exact,k_effort_opt,effort_sep,k_effort_sep_opt,unit_saving,effort_saving
+Anaheim_930100_m100,network,Anaheim,Anaheim,930100,100,Anaheim,use_any_80_27_42,1,1,1,8,[66],[99],1,1,8,1,0.0,0.875
+Anaheim_930100_m100,network,Anaheim,Anaheim,930100,100,Anaheim,avoid_all_82,1,1,1,8,[66],[99],1,1,8,1,0.0,0.875
+Anaheim_930100_m100,network,Anaheim,Anaheim,930100,100,Anaheim,avoid_all_82_76,1,1,1,8,[66],[99],1,1,8,1,0.0,0.875
+Anaheim_930100_m200,network,Anaheim,Anaheim,930100,200,Anaheim,use_any_80_27_42,1,1,1,8,[199],[123],1,1,8,1,0.0,0.875
+Anaheim_930100_m200,network,Anaheim,Anaheim,930100,200,Anaheim,avoid_all_82,1,1,1,8,[199],[178],1,1,8,1,0.0,0.875
+Anaheim_930100_m200,network,Anaheim,Anaheim,930100,200,Anaheim,avoid_all_82_76,1,1,1,8,[199],[123],1,1,8,1,0.0,0.875
+Anaheim_930100_m500,network,Anaheim,Anaheim,930100,500,Anaheim,use_any_80_27_42,1,1,1,8,[430],[401],1,1,8,1,0.0,0.875
+Anaheim_930100_m500,network,Anaheim,Anaheim,930100,500,Anaheim,avoid_all_82,1,1,8,8,[452],[452],8,1,8,1,0.0,0.0
+Anaheim_930100_m500,network,Anaheim,Anaheim,930100,500,Anaheim,avoid_all_82_76,1,1,8,8,[452],[401],8,1,8,1,0.0,0.0
+Anaheim_930101_m100,network,Anaheim,Anaheim,930101,100,Anaheim,use_any_80_27_42,1,1,1,8,[70],[66],1,1,8,1,0.0,0.875
+Anaheim_930101_m100,network,Anaheim,Anaheim,930101,100,Anaheim,avoid_all_82,1,1,1,8,[70],[66],1,1,8,1,0.0,0.875
+Anaheim_930101_m100,network,Anaheim,Anaheim,930101,100,Anaheim,avoid_all_82_76,1,1,1,8,[70],[66],1,1,8,1,0.0,0.875
+Anaheim_930102_m100,network,Anaheim,Anaheim,930102,100,Anaheim,use_any_80_27_42,1,1,1,8,[71],[84],1,1,8,1,0.0,0.875
+Anaheim_930102_m100,network,Anaheim,Anaheim,930102,100,Anaheim,avoid_all_82,1,1,1,8,[71],[84],1,1,8,1,0.0,0.875
+Anaheim_930102_m100,network,Anaheim,Anaheim,930102,100,Anaheim,avoid_all_82_76,1,1,1,8,[71],[84],1,1,8,1,0.0,0.875
+cap131_930500_m100,facility,cap131,cap131,930500,100,OR50,use_any_0,1,1,11,11,[82],[82],11,1,11,1,0.0,0.0
+cap131_930500_m100,facility,cap131,cap131,930500,100,OR50,use_any_0_2,1,1,1,11,[58],[82],1,1,11,1,0.0,0.9090909090909091
+cap131_930500_m100,facility,cap131,cap131,930500,100,OR50,use_any_0_2_4,1,1,1,11,[58],[97],1,1,11,1,0.0,0.9090909090909091
+cap131_930500_m100,facility,cap131,cap131,930500,100,OR50,avoid_all_1,2,2,22,22,"[82, 97]","[82, 97]",22,2,22,2,0.0,0.0
+cap131_930500_m200,facility,cap131,cap131,930500,200,OR50,use_any_0_2,1,1,1,11,[174],[138],1,1,11,1,0.0,0.9090909090909091
+cap131_930500_m200,facility,cap131,cap131,930500,200,OR50,use_any_0_2_4,1,1,1,11,[174],[138],1,1,11,1,0.0,0.9090909090909091
+cap131_930500_m500,facility,cap131,cap131,930500,500,OR50,use_any_0,1,1,11,11,[400],[400],11,1,11,1,0.0,0.0
+cap131_930500_m500,facility,cap131,cap131,930500,500,OR50,use_any_0_2,1,1,1,11,[476],[400],1,1,11,1,0.0,0.9090909090909091
+cap131_930500_m500,facility,cap131,cap131,930500,500,OR50,use_any_0_2_4,1,1,1,11,[476],[400],1,1,11,1,0.0,0.9090909090909091
+cap131_930501_m100,facility,cap131,cap131,930501,100,OR50,use_any_0_2,1,1,1,4,[90],[84],1,1,4,1,0.0,0.75
+cap131_930501_m100,facility,cap131,cap131,930501,100,OR50,use_any_0_2_4,1,1,1,4,[90],[84],1,1,4,1,0.0,0.75
+cap131_930502_m100,facility,cap131,cap131,930502,100,OR50,use_any_0,1,1,11,11,[43],[43],11,1,11,1,0.0,0.0
+cap131_930502_m100,facility,cap131,cap131,930502,100,OR50,use_any_0_2,1,1,1,11,[48],[43],1,1,11,1,0.0,0.9090909090909091
+cap131_930502_m100,facility,cap131,cap131,930502,100,OR50,use_any_0_2_4,1,1,1,11,[89],[43],1,1,11,1,0.0,0.9090909090909091
+cap41_930401_m100,facility,cap41,cap41,930401,100,OR50,use_any_0,2,2,12,12,"[12, 81]","[12, 81]",12,2,12,2,0.0,0.0
+cap41_930401_m100,facility,cap41,cap41,930401,100,OR50,use_any_0_2,2,2,12,12,"[34, 81]","[12, 81]",12,2,12,2,0.0,0.0
+cap41_930401_m100,facility,cap41,cap41,930401,100,OR50,use_any_0_2_4,1,1,11,11,[34],[12],11,1,11,1,0.0,0.0
+cap41_930401_m100,facility,cap41,cap41,930401,100,OR50,avoid_all_1,1,1,11,11,[12],[12],11,1,11,1,0.0,0.0
+cap41_930402_m100,facility,cap41,cap41,930402,100,OR50,use_any_0_2,1,1,11,11,[42],[42],11,1,11,1,0.0,0.0
+cap41_930402_m100,facility,cap41,cap41,930402,100,OR50,use_any_0_2_4,1,1,11,11,[42],[42],11,1,11,1,0.0,0.0
+cap41_930402_m100,facility,cap41,cap41,930402,100,OR50,avoid_all_1,1,1,11,11,[42],[42],11,1,11,1,0.0,0.0
+capa_930600_m100,facility,capa,capa,930600,100,capa,use_any_0,3,3,10,17,"[72, 73, 93]","[53, 72, 93]",10,3,17,3,0.0,0.4117647058823529
+capa_930600_m100,facility,capa,capa,930600,100,capa,use_any_0_2,1,2,1,9,[72],"[72, 93]",1,1,9,2,0.5,0.8888888888888888
+capa_930600_m100,facility,capa,capa,930600,100,capa,use_any_0_2_4,1,2,1,9,[72],"[72, 93]",1,1,9,2,0.5,0.8888888888888888
+capa_930600_m200,facility,capa,capa,930600,200,capa,use_any_0_2,2,3,2,17,"[123, 143]","[93, 123, 180]",2,2,17,3,0.3333333333333333,0.8823529411764706
+capa_930600_m200,facility,capa,capa,930600,200,capa,use_any_0_2_4,2,2,2,9,"[143, 199]","[123, 180]",2,2,9,2,0.0,0.7777777777777778
+capa_930600_m500,facility,capa,capa,930600,500,capa,use_any_0_2,2,2,9,9,"[355, 413]","[355, 413]",9,2,9,2,0.0,0.0
+capa_930600_m500,facility,capa,capa,930600,500,capa,use_any_0_2_4,2,2,9,9,"[355, 413]","[355, 413]",9,2,9,2,0.0,0.0
+capa_930601_m100,facility,capa,capa,930601,100,capa,use_any_0,3,3,17,17,"[27, 59, 94]","[27, 43, 94]",17,3,17,3,0.0,0.0
+capa_930601_m100,facility,capa,capa,930601,100,capa,use_any_0_2,2,2,9,9,"[94, 96]","[94, 96]",9,2,9,2,0.0,0.0
+capa_930601_m100,facility,capa,capa,930601,100,capa,use_any_0_2_4,2,2,9,9,"[94, 96]","[94, 96]",9,2,9,2,0.0,0.0
+capa_930602_m100,facility,capa,capa,930602,100,capa,use_any_0,3,3,24,24,"[67, 79, 83]","[67, 79, 83]",24,3,24,3,0.0,0.0
+capa_930602_m100,facility,capa,capa,930602,100,capa,use_any_0_2,2,2,2,16,"[18, 46]","[79, 83]",2,2,16,2,0.0,0.875
+capa_930602_m100,facility,capa,capa,930602,100,capa,use_any_0_2_4,2,2,2,9,"[18, 46]","[46, 79]",2,2,9,2,0.0,0.7777777777777778
+capb_930700_m100,facility,capb,capb,930700,100,capb,use_any_0,1,1,11,11,[87],[87],11,1,11,1,0.0,0.0
+capb_930700_m100,facility,capb,capb,930700,100,capb,use_any_0_2,1,1,11,11,[87],[87],11,1,11,1,0.0,0.0
+capb_930700_m100,facility,capb,capb,930700,100,capb,use_any_0_2_4,1,1,11,11,[87],[87],11,1,11,1,0.0,0.0
+capb_930700_m100,facility,capb,capb,930700,100,capb,avoid_all_1,1,1,4,4,[94],[38],4,1,4,1,0.0,0.0
+capb_930700_m200,facility,capb,capb,930700,200,capb,use_any_0,1,2,4,15,[114],"[114, 159]",4,1,15,2,0.5,0.7333333333333333
+capb_930700_m200,facility,capb,capb,930700,200,capb,use_any_0_2,1,2,4,15,[114],"[114, 159]",4,1,15,2,0.5,0.7333333333333333
+capb_930700_m200,facility,capb,capb,930700,200,capb,use_any_0_2_4,1,2,4,15,[114],"[114, 159]",4,1,15,2,0.5,0.7333333333333333
+capb_930700_m200,facility,capb,capb,930700,200,capb,avoid_all_1,1,2,4,8,[114],"[38, 114]",4,1,8,2,0.5,0.5
+capb_930701_m100,facility,capb,capb,930701,100,capb,use_any_0,1,1,4,4,[35],[35],4,1,4,1,0.0,0.0
+capb_930701_m100,facility,capb,capb,930701,100,capb,use_any_0_2,1,1,4,4,[35],[35],4,1,4,1,0.0,0.0
+capb_930701_m100,facility,capb,capb,930701,100,capb,use_any_0_2_4,1,1,4,4,[35],[35],4,1,4,1,0.0,0.0
+capb_930701_m100,facility,capb,capb,930701,100,capb,avoid_all_1,1,2,4,5,[35],"[35, 79]",4,1,5,2,0.5,0.2
+capb_930702_m100,facility,capb,capb,930702,100,capb,avoid_all_1,2,3,16,13,"[38, 39]","[39, 50, 98]",13,3,13,3,0.3333333333333333,0.0
+Chicago-Sketch_930300_m100,network,Chicago-Sketch,Chicago-Sketch,930300,100,Chicago-Sketch,use_any_14_31_62,1,1,8,8,[90],[83],8,1,8,1,0.0,0.0
+Chicago-Sketch_930300_m200,network,Chicago-Sketch,Chicago-Sketch,930300,200,Chicago-Sketch,use_any_14_31_62,1,1,8,8,[184],[83],8,1,8,1,0.0,0.0
+Chicago-Sketch_930300_m500,network,Chicago-Sketch,Chicago-Sketch,930300,500,Chicago-Sketch,use_any_14_31_62,1,1,8,8,[465],[226],8,1,8,1,0.0,0.0
+Chicago-Sketch_930300_m500,network,Chicago-Sketch,Chicago-Sketch,930300,500,Chicago-Sketch,avoid_all_16,1,1,8,8,[226],[226],8,1,8,1,0.0,0.0
+Chicago-Sketch_930301_m100,network,Chicago-Sketch,Chicago-Sketch,930301,100,Chicago-Sketch,use_any_14_31,1,1,8,8,[5],[5],8,1,8,1,0.0,0.0
+Chicago-Sketch_930301_m100,network,Chicago-Sketch,Chicago-Sketch,930301,100,Chicago-Sketch,use_any_14_31_62,1,1,8,8,[5],[5],8,1,8,1,0.0,0.0
+Chicago-Sketch_930301_m100,network,Chicago-Sketch,Chicago-Sketch,930301,100,Chicago-Sketch,avoid_all_16,1,1,8,8,[97],[5],8,1,8,1,0.0,0.0
+Chicago-Sketch_930301_m100,network,Chicago-Sketch,Chicago-Sketch,930301,100,Chicago-Sketch,avoid_all_16_63,1,1,8,8,[5],[5],8,1,8,1,0.0,0.0
+Chicago-Sketch_930302_m100,network,Chicago-Sketch,Chicago-Sketch,930302,100,Chicago-Sketch,use_any_14_31_62,1,1,8,8,[77],[77],8,1,8,1,0.0,0.0
+Chicago-Sketch_930302_m100,network,Chicago-Sketch,Chicago-Sketch,930302,100,Chicago-Sketch,avoid_all_16,1,1,8,8,[77],[77],8,1,8,1,0.0,0.0
+Eastern-Massachusetts_930200_m100,network,Eastern-Massachusetts,Eastern-Massachusetts,930200,100,Eastern-Massachusetts,use_any_38_41,1,1,1,8,[71],[61],1,1,8,1,0.0,0.875
+Eastern-Massachusetts_930200_m100,network,Eastern-Massachusetts,Eastern-Massachusetts,930200,100,Eastern-Massachusetts,use_any_38_41_2,1,1,1,8,[1],[61],1,1,8,1,0.0,0.875
+Eastern-Massachusetts_930200_m100,network,Eastern-Massachusetts,Eastern-Massachusetts,930200,100,Eastern-Massachusetts,avoid_all_9,1,1,1,8,[71],[61],1,1,8,1,0.0,0.875
+Eastern-Massachusetts_930200_m200,network,Eastern-Massachusetts,Eastern-Massachusetts,930200,200,Eastern-Massachusetts,use_any_38_41,1,1,8,8,[165],[156],8,1,8,1,0.0,0.0
+Eastern-Massachusetts_930200_m200,network,Eastern-Massachusetts,Eastern-Massachusetts,930200,200,Eastern-Massachusetts,use_any_38_41_2,1,1,1,8,[1],[156],1,1,8,1,0.0,0.875
+Eastern-Massachusetts_930200_m200,network,Eastern-Massachusetts,Eastern-Massachusetts,930200,200,Eastern-Massachusetts,avoid_all_9,1,1,8,8,[165],[156],8,1,8,1,0.0,0.0
+Eastern-Massachusetts_930200_m500,network,Eastern-Massachusetts,Eastern-Massachusetts,930200,500,Eastern-Massachusetts,use_any_38_41,1,1,8,8,[494],[156],8,1,8,1,0.0,0.0
+Eastern-Massachusetts_930200_m500,network,Eastern-Massachusetts,Eastern-Massachusetts,930200,500,Eastern-Massachusetts,use_any_38_41_2,1,1,1,8,[1],[156],1,1,8,1,0.0,0.875
+Eastern-Massachusetts_930200_m500,network,Eastern-Massachusetts,Eastern-Massachusetts,930200,500,Eastern-Massachusetts,avoid_all_9,1,1,8,8,[494],[156],8,1,8,1,0.0,0.0
+Eastern-Massachusetts_930201_m100,network,Eastern-Massachusetts,Eastern-Massachusetts,930201,100,Eastern-Massachusetts,use_any_38_41_2,1,1,1,8,[8],[66],1,1,8,1,0.0,0.875
+Eastern-Massachusetts_930202_m100,network,Eastern-Massachusetts,Eastern-Massachusetts,930202,100,Eastern-Massachusetts,use_any_38_41_2,1,1,1,8,[1],[32],1,1,8,1,0.0,0.875
+SiouxFalls_930000_m100,network,SiouxFalls,SiouxFalls,930000,100,SiouxFalls,use_any_26_9_19,2,2,9,16,"[11, 76]","[11, 56]",9,2,16,2,0.0,0.4375
+SiouxFalls_930000_m100,network,SiouxFalls,SiouxFalls,930000,100,SiouxFalls,avoid_all_0,2,3,16,17,"[23, 86]","[23, 81, 86]",16,2,17,3,0.3333333333333333,0.058823529411764705
+SiouxFalls_930000_m100,network,SiouxFalls,SiouxFalls,930000,100,SiouxFalls,avoid_all_0_4,3,3,24,24,"[11, 23, 86]","[11, 23, 86]",24,3,24,3,0.0,0.0
+SiouxFalls_930000_m200,network,SiouxFalls,SiouxFalls,930000,200,SiouxFalls,use_any_26,3,3,27,27,"[176, 185, 191]","[176, 178, 185]",27,3,27,3,0.0,0.0
+SiouxFalls_930000_m200,network,SiouxFalls,SiouxFalls,930000,200,SiouxFalls,use_any_26_9,3,3,27,27,"[176, 185, 191]","[176, 178, 185]",27,3,27,3,0.0,0.0
+SiouxFalls_930000_m200,network,SiouxFalls,SiouxFalls,930000,200,SiouxFalls,use_any_26_9_19,2,2,19,19,"[176, 191]","[176, 178]",19,2,19,2,0.0,0.0
+SiouxFalls_930000_m500,network,SiouxFalls,SiouxFalls,930000,500,SiouxFalls,use_any_26_9_19,2,2,16,16,"[460, 495]","[460, 495]",16,2,16,2,0.0,0.0
+SiouxFalls_930000_m500,network,SiouxFalls,SiouxFalls,930000,500,SiouxFalls,avoid_all_0,1,2,22,16,[424],"[160, 495]",16,2,16,2,0.5,0.0
+SiouxFalls_930000_m500,network,SiouxFalls,SiouxFalls,930000,500,SiouxFalls,avoid_all_0_4,2,2,30,30,"[424, 460]","[424, 460]",24,3,24,3,0.0,0.0
+SiouxFalls_930001_m100,network,SiouxFalls,SiouxFalls,930001,100,SiouxFalls,use_any_26_9_19,2,2,16,16,"[54, 96]","[54, 96]",16,2,16,2,0.0,0.0
+SiouxFalls_930001_m100,network,SiouxFalls,SiouxFalls,930001,100,SiouxFalls,avoid_all_0,1,2,22,23,[87],"[32, 87]",22,1,23,2,0.5,0.043478260869565216
+SiouxFalls_930001_m100,network,SiouxFalls,SiouxFalls,930001,100,SiouxFalls,avoid_all_0_4,2,2,30,30,"[54, 87]","[54, 87]",30,2,30,2,0.0,0.0
+SiouxFalls_930002_m100,network,SiouxFalls,SiouxFalls,930002,100,SiouxFalls,use_any_26,3,3,24,24,"[76, 81, 86]","[76, 81, 86]",24,3,24,3,0.0,0.0
+SiouxFalls_930002_m100,network,SiouxFalls,SiouxFalls,930002,100,SiouxFalls,use_any_26_9,3,3,24,24,"[76, 81, 86]","[76, 81, 86]",24,3,24,3,0.0,0.0
+SiouxFalls_930002_m100,network,SiouxFalls,SiouxFalls,930002,100,SiouxFalls,use_any_26_9_19,2,2,16,16,"[76, 86]","[76, 86]",16,2,16,2,0.0,0.0

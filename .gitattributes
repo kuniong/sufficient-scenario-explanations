@@ -1,0 +1,14 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+# Preserve exact bytes of recorded observations, solver inputs and benchmark notices.
+*.csv -text
+experiments/**/models/** -text
+experiments/**/records/** -text
+experiments/**/settings/** -text
+experiments/public_benchmarks/sources/** -text
+*.pdf binary
+*.png binary
+*.npz binary
+*.gz binary

@@ -1,0 +1,99 @@
+base_id,property_id,model,source_id,seed,m,effort_exact,effort_sep,stratum,rank_within_stratum,selection_order,selection_reason
+Anaheim_930100_m100,avoid_all_82,network,Anaheim,930100,100,1,8,positive,1,5,eligible in lexicographic order
+Anaheim_930100_m100,avoid_all_82_76,network,Anaheim,930100,100,1,8,positive,2,,earlier selected base in class
+Anaheim_930100_m100,use_any_80_27_42,network,Anaheim,930100,100,1,8,positive,3,,earlier selected base in class
+Anaheim_930100_m200,avoid_all_82,network,Anaheim,930100,200,1,8,positive,4,6,eligible in lexicographic order
+Anaheim_930100_m200,avoid_all_82_76,network,Anaheim,930100,200,1,8,positive,5,,quota filled
+Anaheim_930100_m200,use_any_80_27_42,network,Anaheim,930100,200,1,8,positive,6,,quota filled
+Anaheim_930100_m500,avoid_all_82,network,Anaheim,930100,500,8,8,zero,1,7,eligible in lexicographic order
+Anaheim_930100_m500,avoid_all_82_76,network,Anaheim,930100,500,8,8,zero,2,,earlier selected base in class
+Anaheim_930100_m500,use_any_80_27_42,network,Anaheim,930100,500,1,8,positive,7,,quota filled
+Anaheim_930101_m100,avoid_all_82,network,Anaheim,930101,100,1,8,positive,8,,quota filled
+Anaheim_930101_m100,avoid_all_82_76,network,Anaheim,930101,100,1,8,positive,9,,quota filled
+Anaheim_930101_m100,use_any_80_27_42,network,Anaheim,930101,100,1,8,positive,10,,quota filled
+Anaheim_930102_m100,avoid_all_82,network,Anaheim,930102,100,1,8,positive,11,,quota filled
+Anaheim_930102_m100,avoid_all_82_76,network,Anaheim,930102,100,1,8,positive,12,,quota filled
+Anaheim_930102_m100,use_any_80_27_42,network,Anaheim,930102,100,1,8,positive,13,,quota filled
+Chicago-Sketch_930300_m100,use_any_14_31_62,network,Chicago-Sketch,930300,100,8,8,zero,3,8,eligible in lexicographic order
+Chicago-Sketch_930300_m200,use_any_14_31_62,network,Chicago-Sketch,930300,200,8,8,zero,4,,quota filled
+Chicago-Sketch_930300_m500,avoid_all_16,network,Chicago-Sketch,930300,500,8,8,zero,5,,quota filled
+Chicago-Sketch_930300_m500,use_any_14_31_62,network,Chicago-Sketch,930300,500,8,8,zero,6,,quota filled
+Chicago-Sketch_930301_m100,avoid_all_16,network,Chicago-Sketch,930301,100,8,8,zero,7,,quota filled
+Chicago-Sketch_930301_m100,avoid_all_16_63,network,Chicago-Sketch,930301,100,8,8,zero,8,,quota filled
+Chicago-Sketch_930301_m100,use_any_14_31,network,Chicago-Sketch,930301,100,8,8,zero,9,,quota filled
+Chicago-Sketch_930301_m100,use_any_14_31_62,network,Chicago-Sketch,930301,100,8,8,zero,10,,quota filled
+Chicago-Sketch_930302_m100,avoid_all_16,network,Chicago-Sketch,930302,100,8,8,zero,11,,quota filled
+Chicago-Sketch_930302_m100,use_any_14_31_62,network,Chicago-Sketch,930302,100,8,8,zero,12,,quota filled
+Eastern-Massachusetts_930200_m100,avoid_all_9,network,Eastern-Massachusetts,930200,100,1,8,positive,14,,quota filled
+Eastern-Massachusetts_930200_m100,use_any_38_41,network,Eastern-Massachusetts,930200,100,1,8,positive,15,,quota filled
+Eastern-Massachusetts_930200_m100,use_any_38_41_2,network,Eastern-Massachusetts,930200,100,1,8,positive,16,,quota filled
+Eastern-Massachusetts_930200_m200,avoid_all_9,network,Eastern-Massachusetts,930200,200,8,8,zero,13,,quota filled
+Eastern-Massachusetts_930200_m200,use_any_38_41,network,Eastern-Massachusetts,930200,200,8,8,zero,14,,quota filled
+Eastern-Massachusetts_930200_m200,use_any_38_41_2,network,Eastern-Massachusetts,930200,200,1,8,positive,17,,quota filled
+Eastern-Massachusetts_930200_m500,avoid_all_9,network,Eastern-Massachusetts,930200,500,8,8,zero,15,,quota filled
+Eastern-Massachusetts_930200_m500,use_any_38_41,network,Eastern-Massachusetts,930200,500,8,8,zero,16,,quota filled
+Eastern-Massachusetts_930200_m500,use_any_38_41_2,network,Eastern-Massachusetts,930200,500,1,8,positive,18,,quota filled
+Eastern-Massachusetts_930201_m100,use_any_38_41_2,network,Eastern-Massachusetts,930201,100,1,8,positive,19,,quota filled
+Eastern-Massachusetts_930202_m100,use_any_38_41_2,network,Eastern-Massachusetts,930202,100,1,8,positive,20,,quota filled
+SiouxFalls_930000_m100,avoid_all_0,network,SiouxFalls,930000,100,16,17,positive,21,,quota filled
+SiouxFalls_930000_m100,avoid_all_0_4,network,SiouxFalls,930000,100,24,24,zero,17,,quota filled
+SiouxFalls_930000_m100,use_any_26_9_19,network,SiouxFalls,930000,100,9,16,positive,22,,quota filled
+SiouxFalls_930000_m200,use_any_26,network,SiouxFalls,930000,200,27,27,zero,18,,quota filled
+SiouxFalls_930000_m200,use_any_26_9,network,SiouxFalls,930000,200,27,27,zero,19,,quota filled
+SiouxFalls_930000_m200,use_any_26_9_19,network,SiouxFalls,930000,200,19,19,zero,20,,quota filled
+SiouxFalls_930000_m500,avoid_all_0,network,SiouxFalls,930000,500,16,16,zero,21,,quota filled
+SiouxFalls_930000_m500,avoid_all_0_4,network,SiouxFalls,930000,500,24,24,zero,22,,quota filled
+SiouxFalls_930000_m500,use_any_26_9_19,network,SiouxFalls,930000,500,16,16,zero,23,,quota filled
+SiouxFalls_930001_m100,avoid_all_0,network,SiouxFalls,930001,100,22,23,positive,23,,quota filled
+SiouxFalls_930001_m100,avoid_all_0_4,network,SiouxFalls,930001,100,30,30,zero,24,,quota filled
+SiouxFalls_930001_m100,use_any_26_9_19,network,SiouxFalls,930001,100,16,16,zero,25,,quota filled
+SiouxFalls_930002_m100,use_any_26,network,SiouxFalls,930002,100,24,24,zero,26,,quota filled
+SiouxFalls_930002_m100,use_any_26_9,network,SiouxFalls,930002,100,24,24,zero,27,,quota filled
+SiouxFalls_930002_m100,use_any_26_9_19,network,SiouxFalls,930002,100,16,16,zero,28,,quota filled
+cap131_930500_m100,avoid_all_1,facility,cap131,930500,100,22,22,zero,1,,earlier selected base in class
+cap131_930500_m100,use_any_0,facility,cap131,930500,100,11,11,zero,2,,earlier selected base in class
+cap131_930500_m100,use_any_0_2,facility,cap131,930500,100,1,11,positive,1,2,eligible in lexicographic order
+cap131_930500_m100,use_any_0_2_4,facility,cap131,930500,100,1,11,positive,2,,quota filled
+cap131_930500_m200,use_any_0_2,facility,cap131,930500,200,1,11,positive,3,,quota filled
+cap131_930500_m200,use_any_0_2_4,facility,cap131,930500,200,1,11,positive,4,,quota filled
+cap131_930500_m500,use_any_0,facility,cap131,930500,500,11,11,zero,3,3,eligible in lexicographic order
+cap131_930500_m500,use_any_0_2,facility,cap131,930500,500,1,11,positive,5,,quota filled
+cap131_930500_m500,use_any_0_2_4,facility,cap131,930500,500,1,11,positive,6,,quota filled
+cap131_930501_m100,use_any_0_2,facility,cap131,930501,100,1,4,positive,7,,quota filled
+cap131_930501_m100,use_any_0_2_4,facility,cap131,930501,100,1,4,positive,8,,quota filled
+cap131_930502_m100,use_any_0,facility,cap131,930502,100,11,11,zero,4,4,eligible in lexicographic order
+cap131_930502_m100,use_any_0_2,facility,cap131,930502,100,1,11,positive,9,,quota filled
+cap131_930502_m100,use_any_0_2_4,facility,cap131,930502,100,1,11,positive,10,,quota filled
+cap41_930401_m100,avoid_all_1,facility,cap41,930401,100,11,11,zero,5,,quota filled
+cap41_930401_m100,use_any_0,facility,cap41,930401,100,12,12,zero,6,,quota filled
+cap41_930401_m100,use_any_0_2,facility,cap41,930401,100,12,12,zero,7,,quota filled
+cap41_930401_m100,use_any_0_2_4,facility,cap41,930401,100,11,11,zero,8,,quota filled
+cap41_930402_m100,avoid_all_1,facility,cap41,930402,100,11,11,zero,9,,quota filled
+cap41_930402_m100,use_any_0_2,facility,cap41,930402,100,11,11,zero,10,,quota filled
+cap41_930402_m100,use_any_0_2_4,facility,cap41,930402,100,11,11,zero,11,,quota filled
+capa_930600_m100,use_any_0,facility,capa,930600,100,10,17,positive,11,,quota filled
+capa_930600_m100,use_any_0_2,facility,capa,930600,100,1,9,positive,12,,quota filled
+capa_930600_m100,use_any_0_2_4,facility,capa,930600,100,1,9,positive,13,,quota filled
+capa_930600_m200,use_any_0_2,facility,capa,930600,200,2,17,positive,14,,quota filled
+capa_930600_m200,use_any_0_2_4,facility,capa,930600,200,2,9,positive,15,,quota filled
+capa_930600_m500,use_any_0_2,facility,capa,930600,500,9,9,zero,12,,quota filled
+capa_930600_m500,use_any_0_2_4,facility,capa,930600,500,9,9,zero,13,,quota filled
+capa_930601_m100,use_any_0,facility,capa,930601,100,17,17,zero,14,,quota filled
+capa_930601_m100,use_any_0_2,facility,capa,930601,100,9,9,zero,15,,quota filled
+capa_930601_m100,use_any_0_2_4,facility,capa,930601,100,9,9,zero,16,,quota filled
+capa_930602_m100,use_any_0,facility,capa,930602,100,24,24,zero,17,,quota filled
+capa_930602_m100,use_any_0_2,facility,capa,930602,100,2,16,positive,16,1,mandated
+capa_930602_m100,use_any_0_2_4,facility,capa,930602,100,2,9,positive,17,,quota filled
+capb_930700_m100,avoid_all_1,facility,capb,930700,100,4,4,zero,18,,quota filled
+capb_930700_m100,use_any_0,facility,capb,930700,100,11,11,zero,19,,quota filled
+capb_930700_m100,use_any_0_2,facility,capb,930700,100,11,11,zero,20,,quota filled
+capb_930700_m100,use_any_0_2_4,facility,capb,930700,100,11,11,zero,21,,quota filled
+capb_930700_m200,avoid_all_1,facility,capb,930700,200,4,8,positive,18,,quota filled
+capb_930700_m200,use_any_0,facility,capb,930700,200,4,15,positive,19,,quota filled
+capb_930700_m200,use_any_0_2,facility,capb,930700,200,4,15,positive,20,,quota filled
+capb_930700_m200,use_any_0_2_4,facility,capb,930700,200,4,15,positive,21,,quota filled
+capb_930701_m100,avoid_all_1,facility,capb,930701,100,4,5,positive,22,,quota filled
+capb_930701_m100,use_any_0,facility,capb,930701,100,4,4,zero,22,,quota filled
+capb_930701_m100,use_any_0_2,facility,capb,930701,100,4,4,zero,23,,quota filled
+capb_930701_m100,use_any_0_2_4,facility,capb,930701,100,4,4,zero,24,,quota filled
+capb_930702_m100,avoid_all_1,facility,capb,930702,100,13,13,zero,25,,quota filled

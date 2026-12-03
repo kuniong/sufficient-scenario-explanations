@@ -1,0 +1,22 @@
+{
+  "design": "Frozen before computing public explanation outcomes. All generated streams, prefixes, and directed properties retained. Strength zero; no reorientation of ineligible questions.",
+  "exact_modes": [
+    "canonical",
+    "separated_opt",
+    "separated_greedy",
+    "cold",
+    "warm_only",
+    "hybrid",
+    "hybrid_reuse"
+  ],
+  "cost_objectives": [
+    "unit",
+    "effort"
+  ],
+  "warm_definition": "A feasible separated greedy cover is an incumbent on the explanation objective; no solver MIP-start API claim. A valid master lower bound reaching this incumbent closes the optimization problem.",
+  "gate": "If min negative worst cost on C exceeds the desirable full robust optimum B, accept C. Otherwise only canonical reasoning or a validated bad completion decides. No inconclusive bound is treated as rejection.",
+  "reusable": "Process properties in stored predetermined order, restart completion pool for each objective and scaled base. Transfer a completion iff at least one of its recorded globally optimal decisions violates the new property. Within-query removals remain valid for every choice of positive explanation weights.",
+  "separation_batch": 4,
+  "master_limit_s": 20,
+  "query_limit_s": 45
+}

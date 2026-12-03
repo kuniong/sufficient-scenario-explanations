@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "initial_cell_bounds": 1800,
+  "feasible_routesets_replayed": 3169,
+  "independent_cp_sat_optima": 1500,
+  "independently_verified_terminal_queries": 60,
+  "agreements_with_fully_exact_matrix": 60,
+  "wall_s": 16.790851400000975,
+  "quick": false
+}

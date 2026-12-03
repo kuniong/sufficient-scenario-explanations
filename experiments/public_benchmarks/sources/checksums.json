@@ -1,0 +1,56 @@
+{
+  "SiouxFalls": {
+    "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/master/SiouxFalls/SiouxFalls_net.tntp",
+    "bytes": 3136,
+    "sha256": "ace99b24cec69c273ff0cf3d6d074110177f0cc0ae24b0c7a9f4f4cb5e27635c",
+    "filename": "SiouxFalls_net.tntp"
+  },
+  "Anaheim": {
+    "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/master/Anaheim/Anaheim_net.tntp",
+    "bytes": 41043,
+    "sha256": "99933b415e9500b13907829c37a43cfa9141714fad5af279081e28e5f9356f9a",
+    "filename": "Anaheim_net.tntp"
+  },
+  "Eastern-Massachusetts": {
+    "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/master/Eastern-Massachusetts/EMA_net.tntp",
+    "bytes": 17324,
+    "sha256": "c806a95307029e8f1a4415e5ac24bff392a3fb720e17ac56b960f0c2028c28ae",
+    "filename": "EMA_net.tntp"
+  },
+  "Chicago-Sketch": {
+    "url": "https://raw.githubusercontent.com/bstabler/TransportationNetworks/master/Chicago-Sketch/ChicagoSketch_net.tntp",
+    "bytes": 121396,
+    "sha256": "4396bff6101cb5ad3edaf0eb5b9aec051055cb7f0d85be907d24b43f98bf0027",
+    "filename": "ChicagoSketch_net.tntp"
+  },
+  "cap41": {
+    "url": "https://raw.githubusercontent.com/remicku/supply-chain-network-design/main/data/cap41.txt",
+    "bytes": 10211,
+    "sha256": "f1c527fe58ce165c735d2c74e3cb642571bdfb3e5cc5a42a34fdb4f598329eb1",
+    "filename": "cap41.txt"
+  },
+  "cap131": {
+    "url": "https://raw.githubusercontent.com/remicku/supply-chain-network-design/main/data/cap131.txt",
+    "bytes": 31313,
+    "sha256": "5ec8a0f98b1183f37f55c2efbbfcc4a46b4e236a04a192606bf5cd1f753c2a74",
+    "filename": "cap131.txt"
+  },
+  "capa": {
+    "url": "https://raw.githubusercontent.com/remicku/supply-chain-network-design/main/data/capa.txt",
+    "bytes": 1212349,
+    "sha256": "99df07aec953ac1e1d5e63578a0600aa3b899606a6a19fc1dfcf1a24739783f8",
+    "filename": "capa.txt"
+  },
+  "capb": {
+    "url": "https://raw.githubusercontent.com/remicku/supply-chain-network-design/main/data/capb.txt",
+    "bytes": 1213497,
+    "sha256": "1f35015e05b629877ae805f737c575e50ece0c71d4b818c7b63c0687f14f7728",
+    "filename": "capb.txt"
+  },
+  "capopt": {
+    "url": "https://raw.githubusercontent.com/remicku/supply-chain-network-design/main/data/capopt.txt",
+    "bytes": 1507,
+    "sha256": "8bb065546c7bfa4611873f068c589a6bc2686a891a07d66dbda4c3b11978b634",
+    "filename": "capopt.txt"
+  }
+}

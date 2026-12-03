@@ -1,0 +1,48 @@
+{
+  "sources": [
+    "syn73101",
+    "syn73102",
+    "syn73103",
+    "R101",
+    "C101"
+  ],
+  "fixed_properties": [
+    "include_0",
+    "exclude_1"
+  ],
+  "exact_reference": {
+    "customers": 20,
+    "capacity": 40,
+    "scenarios": [
+      20,
+      100
+    ],
+    "arms": [
+      "EAGER",
+      "FIXED",
+      "ADAPTIVE"
+    ],
+    "max_calls": "3*m",
+    "wall_limit_per_arm_s": 120,
+    "cell_mip_limit_s": 5
+  },
+  "hard_refinement": {
+    "customers": [
+      20,
+      100
+    ],
+    "capacity": 80,
+    "scenarios": [
+      100
+    ],
+    "arms": [
+      "FIXED",
+      "ADAPTIVE"
+    ],
+    "max_calls": 12,
+    "wall_limit_per_arm_s": 90,
+    "lp_rounds": 7,
+    "lp_limit_s": 1.0,
+    "mip_limit_s": 0.25
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "seeds": [
+    42601,
+    42602,
+    42603,
+    42604
+  ],
+  "directions": [
+    "include_north_entrance",
+    "exclude_south_central_bridge"
+  ],
+  "per_query_method_seconds": 120,
+  "per_milp_max_seconds": 120,
+  "threads": 1,
+  "preliminary_seconds": 10,
+  "warm_queries": [
+    [
+      42601,
+      0
+    ],
+    [
+      42602,
+      0
+    ],
+    [
+      42602,
+      1
+    ],
+    [
+      42603,
+      0
+    ],
+    [
+      42604,
+      0
+    ],
+    [
+      42604,
+      1
+    ]
+  ]
+}

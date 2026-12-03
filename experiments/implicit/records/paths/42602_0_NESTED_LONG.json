@@ -1,0 +1,25 @@
+{
+  "base_id": "pathlarge_42602_m500",
+  "seed": 42602,
+  "property_id": "include_north_entrance",
+  "m": 500,
+  "layers": 16,
+  "method": "NESTED_LONG",
+  "status": "OPTIMAL",
+  "lb": 2,
+  "ub": 2,
+  "C": [
+    65,
+    110
+  ],
+  "first_certificate_s": 0.608806399977766,
+  "first_compact_s": 88.55268640001304,
+  "note": null,
+  "vplus": 2667,
+  "vminus": 2673,
+  "wall_s": 88.55269859998953,
+  "outer_candidates": 27,
+  "bad_cuts": 26,
+  "inner_disjunctive_solves": 77,
+  "gap": 0.0
+}

@@ -1,0 +1,13 @@
+source_id,seed,source_arc_count,full_graph_shortest,paths,direct_sums,status
+SiouxFalls,930000,76,23000,48,24000,PASS
+SiouxFalls,930001,76,23000,48,4800,PASS
+SiouxFalls,930002,76,23000,48,4800,PASS
+Anaheim,930100,914,23563,48,24000,PASS
+Anaheim,930101,914,23563,48,4800,PASS
+Anaheim,930102,914,23563,48,4800,PASS
+Eastern-Massachusetts,930200,258,1879,48,24000,PASS
+Eastern-Massachusetts,930201,258,1879,48,4800,PASS
+Eastern-Massachusetts,930202,258,1879,48,4800,PASS
+Chicago-Sketch,930300,2950,153102,48,24000,PASS
+Chicago-Sketch,930301,2950,153102,48,4800,PASS
+Chicago-Sketch,930302,2950,153102,48,4800,PASS

@@ -1,0 +1,8 @@
+cohort,model,method,initial_successes,defeatable,failure_percent,unit
+initial,all,PROPERTY-DELETION,90,20,22.22222222222222,query
+initial,all,VALUE-EXACT,87,0,0.0,query
+holdout,path,PROPERTY-DELETION,108,79,73.14814814814815,query
+holdout,facility,PROPERTY-DELETION,106,81,76.41509433962264,query
+holdout,path,UNIFORM-TRIPLES,1422,1402,98.59353023909986,draw
+holdout,facility,UNIFORM-TRIPLES,1650,1437,87.0909090909091,draw
+holdout,all,SSE-EXACT,214,0,0.0,query

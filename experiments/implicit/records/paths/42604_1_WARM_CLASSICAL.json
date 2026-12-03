@@ -1,0 +1,29 @@
+{
+  "base_id": "pathlarge_42604_m500",
+  "method": "WARM_CLASSICAL",
+  "seed": 42604,
+  "property_id": "exclude_south_central_bridge",
+  "m": 500,
+  "layers": 24,
+  "status": "UNKNOWN",
+  "lb": 1,
+  "ub": 5,
+  "C": [
+    11,
+    255,
+    397,
+    424,
+    441
+  ],
+  "first_certificate_s": 1.4048975000623614,
+  "first_compact_s": 1.8188038000371307,
+  "note": "inner solver status 1: Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+  "vplus": 4092,
+  "vminus": 4108,
+  "warm_size": 5,
+  "wall_s": 120.0880297999829,
+  "outer_candidates": 11,
+  "bad_cuts": 10,
+  "inner_disjunctive_solves": 53,
+  "gap": 0.8
+}

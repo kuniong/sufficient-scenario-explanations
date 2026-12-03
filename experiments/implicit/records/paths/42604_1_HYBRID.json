@@ -1,0 +1,32 @@
+{
+  "base_id": "pathlarge_42604_m500",
+  "seed": 42604,
+  "property_id": "exclude_south_central_bridge",
+  "m": 500,
+  "layers": 24,
+  "method": "HYBRID",
+  "status": "OPTIMAL",
+  "lb": 2,
+  "ub": 2,
+  "C": [
+    290,
+    441
+  ],
+  "first_certificate_s": 1.276343800011091,
+  "first_compact_s": 1.696520600002259,
+  "note": null,
+  "vplus": 4092,
+  "vminus": 4108,
+  "warm_size": 5,
+  "warm_seconds": 1.696520600002259,
+  "dfs_nodes": 1083581,
+  "witness_bank_paths": 3035,
+  "cover_rows": 4,
+  "pool_good_paths": 35,
+  "support_count": 15,
+  "wall_s": 28.591421099961735,
+  "outer_candidates": 6,
+  "bad_cuts": 3,
+  "inner_disjunctive_solves": 0,
+  "gap": 0.0
+}

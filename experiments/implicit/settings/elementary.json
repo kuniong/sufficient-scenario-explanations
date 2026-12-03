@@ -1,0 +1,5 @@
+{
+  "max_exact_attempts_per_config_arm": 20,
+  "complete_mip_time_s": 1.25,
+  "extra_wall_limit_s": 50
+}

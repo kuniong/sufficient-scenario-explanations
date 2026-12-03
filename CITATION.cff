@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using these experiments."
+title: "Sufficient scenario explanations in robust optimization: replication code"
+authors:
+  - family-names: Nguyen
+    given-names: Hung Q.
+type: software
+preferred-citation:
+  type: unpublished
+  title: "Sufficient scenario explanations in robust optimization: From optimal decisions to necessary decisions"
+  authors:
+    - family-names: Nguyen
+      given-names: Hung Q.
+  year: 2026

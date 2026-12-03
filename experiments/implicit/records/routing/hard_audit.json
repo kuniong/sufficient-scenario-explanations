@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "initial_cell_bounds": 3000,
+  "feasible_routesets_replayed": 229,
+  "independent_qroute_dual_proofs": 229,
+  "independently_verified_terminal_queries": 40,
+  "wall_s": 3.134528400027193,
+  "quick": false
+}

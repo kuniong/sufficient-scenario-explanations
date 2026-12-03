@@ -1,0 +1,42 @@
+{
+  "paths": {
+    "regime_weights": [
+      20,
+      20,
+      10,
+      10,
+      20,
+      20
+    ],
+    "second_independent_footprint_probability": 0.25
+  },
+  "graphs": [
+    {
+      "seed": 42601,
+      "layers": 16,
+      "scenario_count": 100
+    },
+    {
+      "seed": 42602,
+      "layers": 16,
+      "scenario_count": 500
+    },
+    {
+      "seed": 42603,
+      "layers": 24,
+      "scenario_count": 100
+    },
+    {
+      "seed": 42604,
+      "layers": 24,
+      "scenario_count": 500
+    }
+  ],
+  "routing_seeds": {
+    "syn73101": 73101,
+    "syn73102": 73102,
+    "syn73103": 73103,
+    "R101": 73104,
+    "C101": 73105
+  }
+}

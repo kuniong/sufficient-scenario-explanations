@@ -1,0 +1,32 @@
+{
+  "base_id": "pathlarge_42604_m500",
+  "seed": 42604,
+  "property_id": "include_north_entrance",
+  "m": 500,
+  "layers": 24,
+  "method": "HYBRID",
+  "status": "OPTIMAL",
+  "lb": 2,
+  "ub": 2,
+  "C": [
+    424,
+    441
+  ],
+  "first_certificate_s": 2.1038757000351325,
+  "first_compact_s": 3.8440707999980077,
+  "note": null,
+  "vplus": 4092,
+  "vminus": 4128,
+  "warm_size": 5,
+  "warm_seconds": 3.8440707999980077,
+  "dfs_nodes": 9295,
+  "witness_bank_paths": 2882,
+  "cover_rows": 3,
+  "pool_good_paths": 55,
+  "support_count": 16,
+  "wall_s": 41.2211501999991,
+  "outer_candidates": 7,
+  "bad_cuts": 5,
+  "inner_disjunctive_solves": 0,
+  "gap": 0.0
+}

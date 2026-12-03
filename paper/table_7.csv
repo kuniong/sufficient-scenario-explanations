@@ -1,0 +1,6 @@
+width,minimum_evidence_cost,minimum_separated_cost,is_full_portfolio
+1,16,16,False
+2,9,16,False
+3,9,16,False
+4,2,16,False
+55,2,16,True

@@ -1,0 +1,25 @@
+{
+  "protocol": "Fixed before generating synthetic disruptions or solving robust models.",
+  "network_sources": ["SiouxFalls", "Anaheim", "Eastern-Massachusetts", "Chicago-Sketch"],
+  "network_files": ["SiouxFalls_net.tntp", "Anaheim_net.tntp", "EMA_net.tntp", "ChicagoSketch_net.tntp"],
+  "facility_sources": ["cap41","cap131","capa","capb"],
+  "replicates_per_source": 3,
+  "seed_rule": "930000 + 100 * index in concatenated network_sources,facility_sources + replicate 0,1,2",
+  "prefixes": {"replicate_0":[100,200,500],"replicate_1":[100],"replicate_2":[100]},
+  "network": {
+    "paths":48,"model":"Directed menu of the first 48 least nominal free-flow-time elementary paths. Preserve all such distinct paths if the menu has fewer. Project parallel arcs to their cheapest nominal representative, native arc order as tiebreak; omit transit via prohibited centroid/zone nodes. Work on largest strongly connected component of through nodes. Set origin farthest by shortest nominal time from smallest ID, then destination farthest from origin, lowest node ID as a tie break. Route generation happens before scenario streams.",
+    "cost_units":"published free-flow travel-time times 1000 then round half up to integer and floor at one, followed by scenario percentage multipliers",
+    "regions":"Five graph-distance Voronoi cells on path-menu supporting nodes; deterministic farthest-first landmarks on the undirected source graph. Arc gets region of its starting node. Regime mixtures are simultaneous regional slowdowns, dual-region pressure and disruption of region-crossing links. Road-level noise is applied after a common regional event.",
+    "properties":"Two chains of three. A/B/C and D/E/F are distinct native directed arcs picked only by nominal menu incidence, with unions approaching 35%,60%,80% of paths; each added arc must strictly expand union without covering all. First group asks for use of at least one of the first 1,2,3 members; second group asks for avoidance of its first 1,2,3 members. If a chain cannot extend with unused arcs, allow already used arcs from the other chain in second chain. A fixed pool of fewer than three addable features is recorded as a topology limitation. Ties by native arc ID."
+  },
+  "facility":{
+    "p":4,"sites":8,"customers":50,"source_capa_capacity":8000,"source_capb_capacity":5000,
+    "subsets":"Use eight evenly spaced source site IDs and at most 50 evenly spaced source customer IDs including endpoints, never selected by outcomes; 70 alternatives per model. All 50 original customers on cap41/cap131. Larger source sizes reduced only in the declared robust adaptation.",
+    "money_units":"1000 times nominal source monetary unit. Original total allocations divided by full customer demand, then rounded to integer tariffs. Opening fees scaled by retained demand share. Uniformly scale selected capacities so mean site capacity is 1.12 times retained nominal demand divided by p. Unlimited emergency backup costs three times max nominal unit tariff plus one.",
+    "regions":"Three cost-profile service regions anchored at local sites 0,3,7. Outage, demand-migration and border-embargo regimes affect demand, capacity and tariffs. Independently verified min-cost flow per opening/scenario.",
+    "properties":"Open any of the first 1,2,3 local sites in chain [0,2,4]. Close all of the first 1,2,3 local sites in chain [1,3,5]. These six properties are fixed for every source and stream."
+  },
+  "weights":"Each scenario costs one desk-review point, plus three for a multi-region assessment, seven for a severity >=65 field inspection, eleven for cross-jurisdiction verification in the third regime. Synthetic administrative points; all known from scenario-generation logs before any SSE optimization.",
+  "grouping":"Source-level inference; nested prefixes and streams within one source never independent. Use fold family OR50 for cap41 and cap131 (shared 50-customer demand panel), capa, capb individually and four separate network families. No observed disruptions or empirically observed verification prices.",
+  "audit":"Recompute all path route costs by direct integer arc summation and validate first route by independent shortest-path formulation; at least six predetermined cell LP checks per facility stream with exact reconstructed integer primal/dual equality; check two original small source nominal MILPs against published objectives. Large original nominal objective validation optional and separate from adapted model."
+}
